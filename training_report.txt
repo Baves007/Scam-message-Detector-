@@ -1,0 +1,19 @@
+Scam Detection Model — Training Report
+Generated: 2026-06-02 13:41:52
+============================================================
+
+Dataset size : 200 rows
+Scam samples : 97
+Legit samples: 103
+Train / Test : 150 / 50
+Threshold    : 0.67
+
+Test-set metrics
+  ROC-AUC   : 0.9696
+  F1 (macro): 0.764
+
+Classification report:
+  Legitimate: precision=0.7027 recall=1.0000 f1=0.8254
+  Scam: precision=1.0000 recall=0.5417 f1=0.7027
+  macro avg: precision=0.8514 recall=0.7708 f1=0.7640
+  weighted avg: precision=0.8454 recall=0.7800 f1=0.7665
